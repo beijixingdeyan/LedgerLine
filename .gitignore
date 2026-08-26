@@ -1,0 +1,49 @@
+# ============================================================
+# LedgerLine 链单网络 —— 仓库忽略规则
+# ============================================================
+
+# 任务/需求说明文件（内含内部任务描述，不随仓库公开）
+blockchain_project_prompt.txt
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version
+.env
+.env.*
+!.env.example
+
+# ---------- Node / 前端 ----------
+node_modules/
+dist/
+build/
+*.log
+*.tsbuildinfo
+
+# ---------- 密钥 / 敏感配置（永远不要提交真实私钥） ----------
+*.key
+*.pem
+*.p12
+secrets/
+credentials/
+*.secret
+
+# ---------- 本地数据库 / 产物 ----------
+*.sqlite3
+*.db
+data/
+out/
+artifacts/
+cache/
+
+# ---------- IDE / 操作系统 ----------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ---------- 文档草稿 ----------
+docs/.draft/
